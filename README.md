@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently searching to hire<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help <br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
+🔭 I’m currently looking for new opportunities <br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help <br>🌱 I’m currently learning Microsoft Azure And Linux operating system <br>💬 Ask me about<br>⚡ Fun fact
 
 
 ## 🌐 Socials:
